@@ -1,0 +1,43 @@
+# Activity 1: Warm-up – Folding Halves
+
+In this opening activity, you will fold a square sheet into equal parts. This simple exercise introduces the idea that fractions can be created through geometry, not just by calculation. By observing creases and equal regions, you will connect physical folding with abstract ideas such as halves and quarters, while building intuition for symmetry and equal division.
+
+---
+
+## Steps
+
+**Step 1:** Fold your square sheet exactly in half.
+
+<center>
+<img src="CURRENT/fig_1.png" alt="Figure 1: Folding square in half" height="250"/>
+</center>
+
+**Step 2:** Open it again and look at the crease.
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'What fraction of the square does one part represent?'
+csq_soln = 'Half'
+csq_check_function = lambda sub, sol: 'half' in sub.lower() or '1/2' in sub or '½' in sub
+csq_size = 30
+csq_explanation = 'When you fold a square exactly in half, each part represents 1/2 (one half) of the original square.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Can you fold the square into 4 equal parts? Try it.'
+csq_soln = 'Yes'
+csq_check_function = lambda sub, sol: 'yes' in sub.lower()
+csq_size = 30
+csq_explanation = 'Yes! By folding the half in half again, you create 4 equal parts, each representing 1/4 of the original square.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Draw or describe what happens when you fold again.'
+csq_soln = '1/8'
+csq_check_function = lambda sub, sol: '1/8' in sub or 'eighth' in sub.lower() or '8' in sub
+csq_size = 50
+csq_explanation = 'Each additional fold doubles the number of parts. After folding 3 times, you have 8 equal parts, each representing 1/8 of the original square.'
+</question>

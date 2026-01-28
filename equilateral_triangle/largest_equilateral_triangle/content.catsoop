@@ -1,0 +1,46 @@
+# Activity 3: Largest Equilateral Triangle
+
+Continuing from the last step, if we follow as shown below we get the largest equilateral triangle.
+
+<center>
+<img src="CURRENT/fig5.png" alt="Figure 5" height="200"/>
+</center>
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'As a result of the middle fold and corner fold, the longer part of the paper gets divided into three completely overlapping parts. What is the measure of each of the angles?'
+csq_soln = '60'
+csq_check_function = lambda sub, sol: '60' in sub
+csq_size = 30
+csq_explanation = 'Since the three parts overlap completely and together form a straight angle (180°), each angle measures $180° ÷ 3 = 60°$.'
+</question>
+
+<center>
+<img src="CURRENT/fig6.png" alt="Figure 6" height="200"/>
+</center>
+
+
+Let's try to answer why we get an equilateral triangle.
+
+<question smallbox>
+csq_prompt = 'The middle fold line is the perpendicular bisector of the shorter side of the paper. What is the property of this line?'
+csq_soln = 'equidistant'
+csq_check_function = lambda sub, sol: 'equidistant' in sub.lower() or 'equal distance' in sub.lower()
+csq_size = 50
+csq_explanation = 'Any point on the perpendicular bisector is equidistant from the two endpoints of the segment it bisects.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Why does the corner fold line make a 60 degrees angle with the side of the paper as shown in Figure 7?'
+csq_soln = '60'
+csq_check_function = lambda sub, sol: '60' in sub.lower() or 'three equal' in sub.lower() or 'trisect' in sub.lower()
+csq_size = 80
+csq_explanation = 'When the corner is folded to the middle line, the fold creates three equal overlapping sections. Since these three angles together form a straight line (180°), each angle is $180° ÷ 3 = 60°$. This is why the corner fold naturally creates the 60° angle needed for an equilateral triangle.'
+</question>
+
+<center>
+<img src="CURRENT/fig7.png" alt="Figure 7" height="200"/>
+</center>

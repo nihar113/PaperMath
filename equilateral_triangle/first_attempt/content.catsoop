@@ -1,0 +1,62 @@
+# Activity 1: First Attempt
+
+## Steps
+
+1. Fold the A4 sheet in any way you think might give an equilateral triangle.
+2. Try to create a shape with three sides.
+3. Check if the triangle you created has equal sides.
+
+<center>
+<img src="CURRENT/fig1.png" alt="Figure 1: First Attempt at Folding" height="200"/>
+</center>
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'Check if two sides of the triangle overlap. What is the triangle called if two sides overlap?'
+csq_soln = 'Isosceles triangle'
+csq_check_function = lambda sub, sol: 'isosceles' in sub.lower()
+csq_size = 30
+csq_explanation = 'A triangle with two equal sides is called an isosceles triangle.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Check if all the three sides of the triangle formed in Figure 1(c) overlap by placing two sides over each other at a time.<br/><br/>If you find that Side 1 = Side 2 and Side 2 = Side 3, then what can you say about Side 1 and Side 3?'
+csq_soln = 'The sides are equal'
+csq_check_function = lambda sub, sol: 'equal' in sub.lower()
+csq_size = 30
+csq_explanation = 'By the transitive property of equality: if Side 1 = Side 2 and Side 2 = Side 3, then Side 1 = Side 3. The sides are equal.'
+</question>
+
+<question smallbox>
+csq_prompt = 'What is this type of triangle called (where all three sides are equal)?'
+csq_soln = 'Equilateral Triangle'
+csq_check_function = lambda sub, sol: 'equilateral' in sub.lower()
+csq_size = 30
+csq_explanation = 'A triangle with all three sides equal is called an equilateral triangle.'
+</question>
+
+<question multiplechoice>
+csq_prompt = 'Does the above triangle in Figure 1(c) have all sides equal? Is the triangle equilateral?'
+csq_options = [
+    'Yes',
+    'No',
+    'Cannot determine'
+]
+csq_soln = 'Yes'
+csq_explanation = 'If all three sides overlap when placed over each other, then all sides are equal, making it an equilateral triangle.'
+</question>
+
+<question smallbox>
+csq_prompt = 'If you keep folding like shown in Figure 2, will you ever get an equilateral triangle? Why?'
+csq_soln = 'No'
+csq_check_function = lambda sub, sol: 'no' in sub.lower()
+csq_size = 50
+csq_explanation = 'No, repeated folding like this will not produce an equilateral triangle because the folding method does not create the precise 60° angles required for an equilateral triangle. You need a specific folding technique to achieve exact equal sides and angles.'
+</question>
+
+<center>
+<img src="CURRENT/fig2.png" alt="Figure 2: Repeated Folding" height="200"/>
+</center>

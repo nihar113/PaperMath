@@ -1,0 +1,40 @@
+# Activity 6: Folding and Infinite Thinking
+
+## The Folding Experiment
+
+- Fold a sheet in half repeatedly
+- Notice: Thickness **doubles** each time!
+
+This is exponential growth in action.
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'What happens after 10 or 20 folds?'
+csq_soln = 'very thick'
+csq_check_function = lambda sub, sol: 'thick' in sub.lower() or 'impossible' in sub.lower() or 'cannot' in sub.lower() or "can't" in sub.lower() or 'difficult' in sub.lower() or 'large' in sub.lower() or 'tall' in sub.lower() or 'high' in sub.lower()
+csq_size = 80
+csq_explanation = 'After 10 folds, the paper is 2¹⁰ = 1,024 layers thick (about 10 cm if paper is 0.1 mm). After 20 folds, it would be 2²⁰ = 1,048,576 layers thick (over 100 meters)! In practice, you cannot fold paper more than about 7-8 times due to the exponentially increasing stiffness.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Hypothetically, what is the height of the folded paper if we could fold it 42 times? What is special about this number?'
+csq_soln = 'moon'
+csq_check_function = lambda sub, sol: 'moon' in sub.lower() or '384' in sub or '400000' in sub or '400,000' in sub or 'space' in sub.lower() or 'astronomical' in sub.lower()
+csq_size = 80
+csq_explanation = 'If paper (0.1 mm thick) is folded 42 times, the height would be 0.1 mm × 2⁴² ≈ 439,805 km. This is greater than the distance to the Moon (~384,400 km)! This demonstrates the astonishing power of exponential growth — just 42 doublings takes you from a thin sheet to beyond the Moon.'
+</question>
+
+<question smallbox>
+csq_prompt = 'The average person uses approximately 55 kg of A4 paper, and a ream of 500 pages weighs around 2.5 kg. What if we stacked all the A4 papers used in a year—how high would it reach?'
+csq_soln = '110 cm'
+csq_check_function = lambda sub, sol: '110' in sub or '1.1' in sub or '11000' in sub or '11,000' in sub or 'meter' in sub.lower() or 'cm' in sub.lower()
+csq_size = 80
+csq_explanation = '55 kg ÷ 2.5 kg/ream = 22 reams = 22 × 500 = 11,000 sheets. If each sheet is about 0.1 mm thick, the stack would be 11,000 × 0.1 mm = 1,100 mm = 110 cm (about 1.1 meters tall)!'
+</question>
+
+<center>
+<img src="CURRENT/activity6_1.png" alt="Figure 1: Paper Folding and Exponential Growth" height="300"/>
+</center>

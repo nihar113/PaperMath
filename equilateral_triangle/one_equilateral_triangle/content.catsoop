@@ -1,0 +1,74 @@
+# Activity 2: One Equilateral Triangle
+
+Here is a method to make an equilateral triangle in an A4.
+
+## Steps
+
+**Step 1: Middle Fold**
+
+1. Fold the A4 sheet in half along the longer side.
+2. Open it to get the middle fold line.
+
+<center>
+<img src="CURRENT/fig3.png" alt="Figure 3: Middle Fold" height="200"/>
+</center>
+
+**Step 2: Corner Fold**
+
+3. Place one bottom corner (B) of the sheet on the middle fold line such that the new fold line passes through the other corner (A).
+4. We get point O.
+
+<center>
+<img src="CURRENT/fig4.png" alt="Figure 4: Corner Fold" height="200"/>
+</center>
+
+Joining O with the two bottom corners A and B gives an equilateral triangle.
+
+---
+
+## Questions
+
+Let's try to answer why the Middle fold and Corner fold produce an equilateral triangle.
+
+<question smallbox>
+csq_prompt = 'The middle fold line is the perpendicular bisector of the shorter side of the paper. What is the property of this line?'
+csq_soln = 'equidistant'
+csq_check_function = lambda sub, sol: 'equidistant' in sub.lower() or 'equal distance' in sub.lower()
+csq_size = 50
+csq_explanation = 'The perpendicular bisector of a line segment has the property that any point on it is equidistant from the two endpoints of the segment.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Why will any point on this middle line be equidistant from the two corners of the paper? Prove it using congruence of triangles.'
+csq_soln = 'congruent triangles'
+csq_check_function = lambda sub, sol: 'congruent' in sub.lower() or 'sas' in sub.lower() or 'rhs' in sub.lower() or 'equal' in sub.lower()
+csq_size = 80
+csq_explanation = 'Let P be any point on the perpendicular bisector, and let the bisector meet the shorter side at M. Then triangles PMA and PMB are congruent by SAS (PM = PM, MA = MB, and angle PMA = angle PMB = 90°). Therefore PA = PB, proving any point on the middle line is equidistant from both corners.'
+</question>
+
+<question smallbox>
+csq_prompt = 'When we make the corner fold, which two sides of the triangle overlap?'
+csq_soln = 'OA and OB'
+csq_check_function = lambda sub, sol: ('oa' in sub.lower() and 'ob' in sub.lower()) or ('ao' in sub.lower() and 'bo' in sub.lower())
+csq_size = 30
+csq_explanation = 'When we fold corner B to point O on the middle line, sides OA and OB overlap, showing that OA = OB.'
+</question>
+
+<question smallbox>
+csq_prompt = 'If side AB = side OA and side OA = side OB, what can you say about side OB and side AB? Is the triangle equilateral?'
+csq_soln = 'equal'
+csq_check_function = lambda sub, sol: 'equal' in sub.lower() or 'equilateral' in sub.lower() or 'yes' in sub.lower()
+csq_size = 50
+csq_explanation = 'By the transitive property of equality: if AB = OA and OA = OB, then AB = OB. Since all three sides are equal (AB = OA = OB), the triangle is equilateral.'
+</question>
+
+<question multiplechoice>
+csq_prompt = 'Verify the claims and check if all the three sides overlap?'
+csq_options = [
+    'Yes, all three sides overlap when folded',
+    'No, only two sides overlap',
+    'Cannot verify by folding'
+]
+csq_soln = 'Yes, all three sides overlap when folded'
+csq_explanation = 'By folding the triangle and placing each pair of sides over each other, you can verify that all three sides are equal in length, confirming this is an equilateral triangle.'
+</question>

@@ -1,0 +1,74 @@
+# Activity 1: A4 Garland
+
+## Warm-up Challenge
+
+**Can you cut a hole in A4 large enough for a person to pass through?**
+
+If we have to put a hole in A4 paper, what is the largest one we can put? Is it only possible to put our head through it, or is it possible to pass a giant object through?
+
+The mathematical concept involved in this can be applied in real life.
+
+**Try it yourself:** Cut a hole in the paper such that you can pass through it and form a garland.
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'If the strip width is 2 cm, what will be the length of the garland?'
+csq_soln = '311.85 cm'
+csq_check_function = lambda sub, sol: '311' in sub.replace(' ', '') or '312' in sub.replace(' ', '') or '3.1' in sub.replace(' ', '')
+csq_size = 30
+csq_explanation = 'The garland length is calculated as (29.7 × 21) / 2 = 311.85 cm (about 3.1 meters).'
+</question>
+
+<question smallbox>
+csq_prompt = 'If the strip width is 3 mm, what will be the length of the garland?'
+csq_soln = '2079 cm'
+csq_check_function = lambda sub, sol: '2079' in sub.replace(' ', '') or '20.79' in sub.replace(' ', '')
+csq_size = 30
+csq_explanation = 'The garland length is calculated as (29.7 × 21) / 0.3 = 2079 cm (about 21 meters)!'
+</question>
+
+<question smallbox>
+csq_prompt = 'What do you notice about the relation between the area of the paper and the perimeter of the garland?'
+csq_soln = 'The entire area of the paper is used up to make the perimeter'
+csq_check_function = lambda sub, sol: 'area' in sub.lower() or 'perimeter' in sub.lower() or 'used' in sub.lower() or 'entire' in sub.lower()
+csq_size = 80
+csq_explanation = 'The entire area of the paper is used up to make the perimeter. The area remains constant, but by cutting thinner strips, we dramatically increase the perimeter (length) of the garland.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Extension: How would the garland length change if we used A3 instead of A4, with a strip width of 2 cm?'
+csq_soln = '623.7 cm'
+csq_check_function = lambda sub, sol: '623' in sub.replace(' ', '') or '624' in sub.replace(' ', '') or '6.2' in sub.replace(' ', '')
+csq_size = 30
+csq_explanation = 'For A3 paper (42 cm × 29.7 cm) with a 2 cm strip width: (42 × 29.7) / 2 = 623.7 cm (about 6.2 meters). This is approximately double the A4 garland length!'
+</question>
+
+---
+
+## What is '4' in A4 Paper?
+
+In this short conceptual pause, you investigate what "A4" actually means. Rather than memorizing definitions, you will uncover how A-series papers are generated through repeated halving and why this system is especially powerful for printing and scaling. This connects everyday objects with mathematical structure.
+
+Here you experimentally search for a special rectangle whose shape remains unchanged when folded in half. By measuring different rectangles and tracking their length-to-breadth ratios, you will discover that only one specific ratio stays invariant. This activity introduces proportional reasoning and prepares you to uncover the defining property of A-series paper.
+
+<question multiplechoice>
+csq_prompt = "What does the '4' in A4 paper represent?"
+csq_options = [
+    '4 sides',
+    '4 right angles at the corners',
+    'Number of folds of some big paper'
+]
+csq_soln = 'Number of folds of some big paper'
+csq_explanation = "The '4' in A4 indicates that A4 is created by folding the base A0 paper 4 times (or equivalently, A4 has an area equal to 1/16 of A0). A0 → A1 → A2 → A3 → A4. Each fold halves the area."
+</question>
+
+<question smallbox>
+csq_prompt = 'Extension: Why is this system useful for photocopying, scaling, and printing?'
+csq_soln = 'ratio'
+csq_check_function = lambda sub, sol: 'ratio' in sub.lower() or 'scale' in sub.lower() or 'proportion' in sub.lower() or 'same' in sub.lower() or 'consistent' in sub.lower() or 'fit' in sub.lower()
+csq_size = 80
+csq_explanation = 'The A-series system is useful because all sizes have the same length-to-breadth ratio (√2:1). This means you can scale any document to a different A-size and it will fit perfectly without distortion or wasted margins. Two A4 pages fit exactly on one A3, and one A4 can be reduced to fit exactly on A5.'
+</question>

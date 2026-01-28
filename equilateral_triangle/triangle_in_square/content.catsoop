@@ -1,0 +1,19 @@
+# Activity 5: Equilateral Triangle in a Square
+
+Instead of a rectangular paper, if we take a square paper, then here is a method to get an equilateral triangle. In the rectangular paper we made one corner fold at the base. In a square paper, we make two corner folds — one at each bottom corner.
+
+<center>
+<img src="CURRENT/fig10.png" alt="Figure 10" height="200"/>
+</center>
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'Why does the middle fold and the two corner folds result in an equilateral triangle?'
+csq_soln = '60'
+csq_check_function = lambda sub, sol: '60' in sub.lower() or 'equal' in sub.lower() or 'equidistant' in sub.lower() or 'perpendicular bisector' in sub.lower()
+csq_size = 80
+csq_explanation = 'The middle fold creates a perpendicular bisector, making any point on it equidistant from both bottom corners. Each corner fold brings a bottom corner to the middle line, creating a 60° angle (as shown in Activity 3). With two corner folds from both bottom corners meeting at a point on the middle line, we get a triangle with all three angles equal to 60°, making it equilateral.'
+</question>

@@ -1,0 +1,39 @@
+# Extensions (Optional Challenges)
+
+These extension activities are for students who want to explore deeper mathematical connections and challenge themselves further with advanced folding techniques and theoretical questions.
+
+---
+
+## Extension Questions
+
+<question smallbox>
+csq_prompt = 'Try folding into sevenths (1/7). Is it possible?'
+csq_soln = 'yes'
+csq_check_function = lambda sub, sol: 'yes' in sub.lower() or 'possible' in sub.lower() or 'can' in sub.lower() or len(sub) > 10
+csq_size = 80
+csq_explanation = 'Yes, it is possible! Using Haga\'s recursive method: start with 1/2, fold to get 1/3, then 1/4, 1/5, 1/6, and finally 1/7. Each step uses the previous fraction to construct the next. While it requires 6 sequential folds, it produces an exact 1/7 division.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Explore what happens if you keep repeating folds. Can you approximate irrational numbers?'
+csq_soln = 'approximate'
+csq_check_function = lambda sub, sol: 'approximate' in sub.lower() or 'close' in sub.lower() or 'approach' in sub.lower() or 'converge' in sub.lower() or len(sub) > 10
+csq_size = 80
+csq_explanation = 'While each individual fold creates a rational number, you can approximate irrational numbers by creating rational sequences that converge to them. For example, the sequence 1/1, 3/2, 7/5, 17/12... converges to √2. Each term can be constructed through folding, getting closer and closer to the irrational target.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Can you describe folding as a step-by-step algorithm?'
+csq_soln = 'algorithm'
+csq_check_function = lambda sub, sol: 'step' in sub.lower() or 'algorithm' in sub.lower() or 'procedure' in sub.lower() or len(sub) > 10
+csq_size = 80
+csq_explanation = 'Folding Algorithm for 1/n: INPUT: n (target denominator). INITIALIZE: current = 1/2 (fold square in half). FOR k = 3 to n: Mark point P at position current on edge. Fold corner to P. Mark new crease point as current = 1/k. END FOR. OUTPUT: Point at 1/n. This algorithm has O(n) folds to reach any unit fraction.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Research other origami theorems and compare them with Haga\'s. What did you find?'
+csq_soln = 'research'
+csq_check_function = lambda sub, sol: len(sub) > 10
+csq_size = 80
+csq_explanation = 'Other famous origami theorems include: (1) Huzita-Hatori axioms - 7 fundamental fold operations, (2) Kawasaki\'s theorem - conditions for flat-foldability, (3) Maekawa\'s theorem - relationship between mountain and valley folds, (4) Fujimoto\'s approximation method - iterative folding for any fraction. These connect paper folding to advanced mathematics including solving cubic equations!'
+</question>

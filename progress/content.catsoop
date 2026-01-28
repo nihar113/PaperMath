@@ -1,0 +1,184 @@
+<python>
+import catsoop.cslog as cslog
+import os
+import re
+
+# Define all exercises with their paths and names
+# Format: (module_path, activity_path, activity_name)
+exercises = [
+    # Module 1: Equilateral Triangle
+    ('equilateral_triangle', 'first_attempt', 'First Attempt'),
+    ('equilateral_triangle', 'one_equilateral_triangle', 'One Equilateral Triangle'),
+    ('equilateral_triangle', 'largest_equilateral_triangle', 'Largest Equilateral Triangle'),
+    ('equilateral_triangle', 'triangle_to_largest', 'Equilateral Triangle to Largest'),
+    ('equilateral_triangle', 'triangle_in_square', 'Equilateral Triangle in a Square'),
+]
+
+def count_questions_in_exercise(module_path, activity_path):
+    """Count total number of questions in an exercise by reading the file"""
+    course_root = os.path.join(cs_data_root, 'courses', cs_course)
+    file_path = os.path.join(course_root, module_path, activity_path, 'content.catsoop')
+
+    if not os.path.exists(file_path):
+        return 0
+
+    try:
+        with open(file_path, 'r') as f:
+            content = f.read()
+
+        # Count <question> tags (matches <question pythonliteral>, <question multiplechoice>, etc.)
+        question_count = len(re.findall(r'<question\s+\w+>', content))
+        return question_count
+    except:
+        return 0
+
+def get_exercise_status(module_path, activity_path):
+    """Get the submission status for an exercise"""
+    path = [cs_course, module_path, activity_path]
+
+    logs = cslog.most_recent(
+        cs_username,
+        path,
+        'problemstate',
+        {}
+    )
+
+    if not logs:
+        return None
+
+    scores = logs.get('scores', {})
+    filtered_scores = {k: v for k, v in scores.items() if not k.startswith('_')}
+
+    return filtered_scores
+
+def calculate_stats(scores, total_questions):
+    """Calculate correct/attempted/total questions"""
+    if scores is None:
+        attempted = 0
+        correct = 0
+    else:
+        attempted = len(scores)
+        correct = sum(1 for score in scores.values() if score >= 1.0)
+
+    return correct, attempted, total_questions
+</python>
+
+# Your Progress
+
+<div style="max-width: 1000px; margin: 20px auto;">
+
+<p>Track your progress across all Paper Math modules and activities. Complete each activity by answering all questions correctly!</p>
+
+<python>
+# Calculate overall statistics
+total_correct = 0
+total_attempted = 0
+total_questions = 0
+
+for module_path, activity_path, activity_name in exercises:
+    tq = count_questions_in_exercise(module_path, activity_path)
+    scores = get_exercise_status(module_path, activity_path)
+    c, a, t = calculate_stats(scores, tq)
+    total_correct += c
+    total_attempted += a
+    total_questions += t
+
+if total_questions > 0:
+    overall_percent = (total_correct / total_questions) * 100
+else:
+    overall_percent = 0
+
+print(f'<div style="background: linear-gradient(135deg, #E63946 0%, #F4A261 100%); color: white; padding: 20px; border-radius: 10px; margin-bottom: 20px;">')
+print(f'<h3 style="margin: 0;">📊 Overall Progress</h3>')
+print(f'<p style="font-size: 24px; margin: 10px 0;"><strong>{total_correct}</strong> / <strong>{total_questions}</strong> questions correct ({overall_percent:.1f}%)</p>')
+print(f'<div style="background: rgba(255,255,255,0.3); border-radius: 5px; height: 20px; overflow: hidden;">')
+print(f'<div style="background: white; height: 100%; width: {overall_percent}%; transition: width 0.3s;"></div>')
+print(f'</div>')
+print(f'</div>')
+</python>
+
+<python>
+# Generate the progress table
+print('<table border="1" style="width: 100%; border-collapse: collapse; margin: 20px 0;">')
+print('<thead>')
+print('<tr style="background-color: #E63946; color: white;">')
+print('<th style="padding: 12px; text-align: left;">Activity</th>')
+print('<th style="padding: 12px; text-align: center;">Module</th>')
+print('<th style="padding: 12px; text-align: center;">Status</th>')
+print('<th style="padding: 12px; text-align: center;">Correct</th>')
+print('<th style="padding: 12px; text-align: center;">Attempted</th>')
+print('<th style="padding: 12px; text-align: center;">Total</th>')
+print('<th style="padding: 12px; text-align: center;">Score</th>')
+print('</tr>')
+print('</thead>')
+print('<tbody>')
+
+current_module = None
+for module_path, activity_path, activity_name in exercises:
+    total_questions = count_questions_in_exercise(module_path, activity_path)
+    scores = get_exercise_status(module_path, activity_path)
+    correct, attempted, total = calculate_stats(scores, total_questions)
+
+    # Module name formatting
+    module_display = module_path.replace('_', ' ').title()
+
+    # Determine status and styling
+    if total == 0:
+        status = '○ No Questions'
+        bg_color = '#f8f9fa'
+        correct_text = '0'
+        attempted_text = '0'
+        total_text = '0'
+        avg_score = '-'
+    elif scores is None or attempted == 0:
+        status = '○ Not Started'
+        bg_color = '#f8f9fa'
+        correct_text = '0'
+        attempted_text = '0'
+        total_text = str(total)
+        avg_score = '-'
+    else:
+        correct_text = str(correct)
+        attempted_text = str(attempted)
+        total_text = str(total)
+
+        avg_score_num = correct / total if total > 0 else 0
+        avg_score = f'{avg_score_num * 100:.0f}%'
+
+        if correct == total:
+            status = '✓ Complete'
+            bg_color = '#d4edda'
+        elif correct > 0:
+            status = '◐ In Progress'
+            bg_color = '#fff3cd'
+        else:
+            status = '◔ Started'
+            bg_color = '#f8d7da'
+
+    # Print row
+    print(f'<tr style="background-color: {bg_color};">')
+    print(f'<td style="padding: 10px;"><a href="{module_path}/{activity_path}" style="color: #E63946; text-decoration: none; font-weight: 500;">{activity_name}</a></td>')
+    print(f'<td style="padding: 10px; text-align: center;">{module_display}</td>')
+    print(f'<td style="padding: 10px; text-align: center; font-weight: bold;">{status}</td>')
+    print(f'<td style="padding: 10px; text-align: center;">{correct_text}</td>')
+    print(f'<td style="padding: 10px; text-align: center;">{attempted_text}</td>')
+    print(f'<td style="padding: 10px; text-align: center;">{total_text}</td>')
+    print(f'<td style="padding: 10px; text-align: center; font-weight: bold;">{avg_score}</td>')
+    print('</tr>')
+
+print('</tbody>')
+print('</table>')
+</python>
+
+---
+
+## Legend
+
+| Status | Meaning |
+|--------|---------|
+| ○ Not Started | You haven't attempted any questions in this activity |
+| ◔ Started | You've attempted questions but haven't gotten any correct yet |
+| ◐ In Progress | You've gotten some questions correct |
+| ✓ Complete | You've answered all questions correctly! |
+
+</div>

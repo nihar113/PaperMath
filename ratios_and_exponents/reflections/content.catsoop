@@ -1,0 +1,31 @@
+# Reflections
+
+Take a moment to reflect on what you've learned throughout this module about A-series paper, ratios, and irrational numbers.
+
+---
+
+## Reflection Questions
+
+<question smallbox>
+csq_prompt = 'Why do you think √2 was chosen for the A-series paper design?'
+csq_soln = 'ratio preserved'
+csq_check_function = lambda sub, sol: 'ratio' in sub.lower() or 'halv' in sub.lower() or 'fold' in sub.lower() or 'scale' in sub.lower() or 'same' in sub.lower() or 'constant' in sub.lower() or 'proportion' in sub.lower()
+csq_size = 80
+csq_explanation = '√2 was chosen because it is the only ratio that preserves itself when the paper is halved. This makes the A-series perfect for scaling: A4 can be enlarged to A3 or reduced to A5 without any distortion or wasted space. It also simplifies printing, photocopying, and booklet making.'
+</question>
+
+<question smallbox>
+csq_prompt = 'How do area and perimeter behave differently in these activities?'
+csq_soln = 'independent'
+csq_check_function = lambda sub, sol: 'independent' in sub.lower() or 'different' in sub.lower() or 'perimeter' in sub.lower() or 'area' in sub.lower() or 'increase' in sub.lower() or 'constant' in sub.lower() or 'change' in sub.lower()
+csq_size = 80
+csq_explanation = 'Area and perimeter are independent properties. In the garland activity, we kept area constant but dramatically increased perimeter by cutting thin strips. In folding, we kept area constant but changed the shape. When scaling, area grows with the square of the scale factor, while perimeter grows linearly.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Did working with paper make irrational numbers feel more concrete?'
+csq_soln = 'yes'
+csq_check_function = lambda sub, sol: 'yes' in sub.lower() or 'concrete' in sub.lower() or 'tangible' in sub.lower() or 'real' in sub.lower() or 'understand' in sub.lower() or 'physical' in sub.lower()
+csq_size = 80
+csq_explanation = 'Working with physical paper helps make abstract concepts like √2 tangible. You can see that the ratio stays the same when folding, feel the exponential growth when folding repeatedly, and understand why exact measurements are impossible for irrational dimensions. Mathematics becomes something you can touch and manipulate!'
+</question>

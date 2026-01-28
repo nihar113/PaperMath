@@ -1,0 +1,63 @@
+# Activity 4: From A4 to A0
+
+When we keep two A4 sheets side by side along the length, we get an A3 sheet. Similarly, with two A3 sheets, we get A2 and so on.
+
+**How many A4 papers are needed to make an A0 paper?**
+
+<center>
+<img src="CURRENT/activity4_1.png" alt="Figure 1: A-series paper sizes from A0 to A4" height="300"/>
+</center>
+
+Think about it:
+- A3 = 2 × A4
+- A2 = 2 × A3 = 4 × A4
+- A1 = 2 × A2 = 8 × A4
+- A0 = 2 × A1 = **16 × A4**
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'If A0 has an area of 1 m², what is the area of A4?'
+csq_soln = '1/16 m²'
+csq_check_function = lambda sub, sol: '1/16' in sub or '0.0625' in sub or '625' in sub or '16' in sub
+csq_size = 30
+csq_explanation = 'Since A4 is obtained by halving A0 four times (A0 → A1 → A2 → A3 → A4), the area is halved 4 times: 1 ÷ 2⁴ = 1/16 m² = 0.0625 m² = 625 cm².'
+</question>
+
+<question smallbox>
+csq_prompt = 'What is special about the area of the A4 paper?'
+csq_soln = 'power of 2'
+csq_check_function = lambda sub, sol: 'power' in sub.lower() or '2' in sub or 'half' in sub.lower() or 'fraction' in sub.lower() or '16' in sub or 'divide' in sub.lower()
+csq_size = 80
+csq_explanation = 'The area of A4 is exactly 1/16 of a square meter (a power of 2 fraction). Each A-size paper has an area that is a power-of-2 fraction of 1 m². This makes the A-series mathematically elegant: A(n) has area = 1/2ⁿ m².'
+</question>
+
+---
+
+## Extension Questions
+
+<question smallbox>
+csq_prompt = '👉 Extension: Challenge — Can you cut an A4 sheet in such a way that it is a square?'
+csq_soln = 'fold'
+csq_check_function = lambda sub, sol: 'fold' in sub.lower() or 'yes' in sub.lower() or 'corner' in sub.lower() or 'diagonal' in sub.lower() or 'cut' in sub.lower()
+csq_size = 80
+csq_explanation = 'Yes! Fold one corner of the A4 to the opposite edge to create a diagonal fold. The excess rectangle can be cut off, leaving a perfect square. The square will have sides equal to the shorter dimension of the A4 (21 cm).'
+</question>
+
+<question smallbox>
+csq_prompt = '👉 Extension: What happens to the area when you double the side length of any polygon?'
+csq_soln = '4 times'
+csq_check_function = lambda sub, sol: '4' in sub or 'four' in sub.lower() or 'quadruple' in sub.lower() or 'square' in sub.lower()
+csq_size = 50
+csq_explanation = 'When you double the side length of any polygon, the area becomes 4 times larger (2² = 4). This is because area scales with the square of the linear dimension. In general, if you multiply side length by k, area multiplies by k².'
+</question>
+
+<question smallbox>
+csq_prompt = '👉 Extension: Why is A4 length 29.7 cm (and not 29 cm or 30 cm)?'
+csq_soln = 'sqrt(2)'
+csq_check_function = lambda sub, sol: 'sqrt' in sub.lower() or '√2' in sub or 'root 2' in sub.lower() or 'irrational' in sub.lower() or 'ratio' in sub.lower() or 'exact' in sub.lower() or '1.414' in sub
+csq_size = 80
+csq_explanation = 'A4 dimensions must satisfy two conditions: (1) Area = 1/16 m² = 625 cm², and (2) Length/Breadth = √2. Solving these: B² × √2 = 625, giving B ≈ 21.0 cm and L = B × √2 ≈ 29.7 cm. The value 29.7 is the closest millimeter approximation to the exact irrational value!'
+</question>

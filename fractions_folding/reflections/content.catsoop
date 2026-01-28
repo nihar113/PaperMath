@@ -1,0 +1,31 @@
+# Reflections
+
+In this final section, you will step back and reflect on your learning. You will think about how folding replaces measuring, where fractions appear in everyday life, and how geometry supports arithmetic. Reflection helps consolidate both conceptual understanding and problem-solving strategies.
+
+---
+
+## Reflection Questions
+
+<question smallbox>
+csq_prompt = 'How does folding help us divide shapes without measuring?'
+csq_soln = 'geometry'
+csq_check_function = lambda sub, sol: 'fold' in sub.lower() or 'equal' in sub.lower() or 'symmetr' in sub.lower() or 'geometry' in sub.lower() or len(sub) > 10
+csq_size = 80
+csq_explanation = 'Folding creates exact divisions through geometric properties rather than measurement. When we fold paper so that edges or corners align, we use symmetry and equal distances to create precise fractions. The fold itself becomes a construction tool that guarantees equality through the physical alignment of parts.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Where do you see fractions in your daily life?'
+csq_soln = 'examples'
+csq_check_function = lambda sub, sol: len(sub) > 10
+csq_size = 80
+csq_explanation = 'Fractions appear everywhere: cooking recipes (1/2 cup, 1/4 teaspoon), time (quarter past, half hour), money (quarters, half dollars), music (half notes, quarter notes), sports (halftime, quarters), discounts (1/3 off), and sharing (dividing pizza into equal slices). Paper sizes (A4 is 1/16 of A0) are also fractions!'
+</question>
+
+<question smallbox>
+csq_prompt = 'What new ideas about fractions and geometry did you learn today?'
+csq_soln = 'learning'
+csq_check_function = lambda sub, sol: len(sub) > 10
+csq_size = 80
+csq_explanation = 'Key insights from this module: (1) Fractions can be constructed geometrically, not just calculated, (2) Haga\'s fold creates exact thirds from halves using similar triangles, (3) There is a recursive relationship: 1/n leads to 1/(n+1), (4) Geometry and algebra are deeply connected, (5) Paper folding is a form of mathematical proof!'
+</question>

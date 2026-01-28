@@ -1,0 +1,49 @@
+# Activity 5: Dimensions of A0 Paper
+
+The area of A0 sheet is **1 m²**. Let's figure out the dimensions of the A0 paper.
+
+We know:
+- Area of A0 = 1 m² = 10,000 cm²
+- Length/Breadth = √2
+
+Using these two facts, we can calculate the exact dimensions!
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'What are the dimensions of A0 paper?'
+csq_soln = '84.1 cm × 118.9 cm'
+csq_check_function = lambda sub, sol: ('84' in sub and '118' in sub) or ('841' in sub and '1189' in sub) or ('119' in sub and '84' in sub)
+csq_size = 50
+csq_explanation = 'Let breadth = B and length = L = B√2. Area = L × B = B × B√2 = B²√2 = 10,000 cm². So B² = 10,000/√2 ≈ 7071, giving B ≈ 84.1 cm and L = 84.1 × √2 ≈ 118.9 cm. The standard A0 dimensions are 841 mm × 1189 mm.'
+</question>
+
+<question smallbox>
+csq_prompt = 'How many A4 fit into A0?'
+csq_soln = '16'
+csq_check_function = lambda sub, sol: '16' in sub
+csq_size = 20
+csq_explanation = 'A4 is obtained by halving A0 four times: A0 → A1 → A2 → A3 → A4. Each halving doubles the count, so: 2⁴ = 16 A4 sheets fit into one A0.'
+</question>
+
+<question smallbox>
+csq_prompt = 'How many A8 in A3?'
+csq_soln = '32'
+csq_check_function = lambda sub, sol: '32' in sub
+csq_size = 20
+csq_explanation = 'From A3 to A8, we halve 5 times: A3 → A4 → A5 → A6 → A7 → A8. So 2⁵ = 32 A8 sheets fit into one A3.'
+</question>
+
+---
+
+## Extension
+
+<question smallbox>
+csq_prompt = '👉 Extension: What fraction of A2 is A7?'
+csq_soln = '1/32'
+csq_check_function = lambda sub, sol: '1/32' in sub or '32' in sub or '0.03125' in sub
+csq_size = 30
+csq_explanation = 'From A2 to A7, we halve 5 times: A2 → A3 → A4 → A5 → A6 → A7. Each halving cuts the area in half, so A7 = A2 × (1/2)⁵ = A2 × 1/32. A7 is 1/32 of A2.'
+</question>

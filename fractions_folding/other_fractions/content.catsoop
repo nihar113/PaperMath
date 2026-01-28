@@ -1,0 +1,35 @@
+# Activity 3: Folding Other Fractions
+
+Now that you have folded halves and thirds, you will experiment with creating other fractions such as 1/4 and 1/5. This activity encourages exploration and pattern-finding. You will compare different folds, notice which fractions are easier or harder to construct, and begin recognizing structures that repeat across different fractions.
+
+---
+
+## Steps
+
+**Step 1:** Try folding to create 1/4 and 1/5 using similar methods.
+
+<center>
+<img src="CURRENT/fig_4.png" alt="Figure 4: Folding other fractions" height="250"/>
+</center>
+
+**Step 2:** Record your results.
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'Which fractions were easy to fold? Which were hard?'
+csq_soln = 'descriptive'
+csq_check_function = lambda sub, sol: len(sub) > 10
+csq_size = 80
+csq_explanation = 'Fractions like 1/2, 1/4, 1/8 (powers of 2) are easy because they just require repeated halving. Fractions like 1/3, 1/5, 1/7 are harder because they require special techniques like Haga\'s fold. The difficulty depends on whether the denominator is a power of 2 or requires more complex constructions.'
+</question>
+
+<question smallbox>
+csq_prompt = 'What pattern do you notice as you fold more fractions?'
+csq_soln = 'descriptive'
+csq_check_function = lambda sub, sol: len(sub) > 10
+csq_size = 80
+csq_explanation = 'You may notice that: (1) Each fraction can be built from previous ones, (2) Folding to a point that gives 1/n can help you find 1/(n+1), (3) The triangles formed always have similar properties, (4) There is a recursive pattern in how fractions are constructed.'
+</question>

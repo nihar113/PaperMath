@@ -1,0 +1,45 @@
+# Activity 2: Folding into Thirds (Haga's Fold)
+
+Dividing something into thirds is harder than dividing it into halves—but paper folding offers a surprising solution. In this activity, you will use a classic origami technique (Haga's fold) to create an exact one-third without measuring. You will carefully follow a sequence of folds and then investigate why this method works, beginning the transition from hands-on exploration to geometric reasoning.
+
+---
+
+## Steps
+
+**Step 1:** Mark the midpoint of the top side with a small crease. (refer Figure 1 from Activity 1)
+
+**Step 2:** Fold the bottom-left corner up to meet this midpoint.
+
+<center>
+<img src="CURRENT/fig_2.png" alt="Figure 2: Folding bottom-left corner to midpoint" height="250"/>
+</center>
+
+<center>
+<img src="CURRENT/fig_3.png" alt="Figure 3: Result of Haga's fold" height="250"/>
+</center>
+
+**Step 3:** Look at where the right edge intersects the bottom edge (Figure 2).
+
+**Step 4:** Fold the top edge such that the right top corner touches the point marked in the previous step. The fold must be parallel to the bottom edge. (Figure 3).
+
+**Step 5:** Mark the point where the new crease is formed.
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'Measure where the right edge of the square crosses the bottom edge. What fraction does it divide the right edge into?'
+csq_soln = '2/3'
+csq_check_function = lambda sub, sol: '2/3' in sub or 'two-thirds' in sub.lower() or 'two thirds' in sub.lower()
+csq_size = 30
+csq_explanation = 'The fold divides the edge into 2/3 and 1/3 parts. This is the magic of Haga\'s fold — it precisely creates thirds from halves!'
+</question>
+
+<question smallbox>
+csq_prompt = 'Why do you think this method gives exactly one-third? (Add your solution as an image if needed)'
+csq_soln = 'similar triangles'
+csq_check_function = lambda sub, sol: 'triangle' in sub.lower() or 'ratio' in sub.lower() or 'geometry' in sub.lower() or 'proportion' in sub.lower() or len(sub) > 10
+csq_size = 80
+csq_explanation = 'The method works because of similar triangles formed during the fold. When you fold the corner to the midpoint, the resulting triangles have sides in the ratio 1:2:3, which naturally creates the one-third division.'
+</question>

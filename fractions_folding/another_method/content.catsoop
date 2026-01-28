@@ -1,0 +1,63 @@
+# Activity 5: Folding Fractions using Another Method
+
+Here you will explore an alternative construction that uses reflections and perpendiculars to generate precise fractions. This activity connects paper folding with coordinate geometry and algebraic relationships. You will analyze lengths, construct symbolic relationships, and discover how geometric constraints yield exact numerical results.
+
+---
+
+## Steps
+
+**Step 1:** Select a point F on AB such that AF = 1/2 AB.
+
+<center>
+<img src="CURRENT/fig_56.png" alt="Figure 5 & 6: Selecting point F and reflection folds" height="300"/>
+</center>
+
+**Step 2:** Then reflect the point B onto G using a fold about the line CF (Figure 6).
+
+**Step 3:** Reflect D about a line segment CE that coincides with G. Fold lines are CE and CF (Figure 6).
+
+**Step 4:** Measure ED. What fraction of AD is ED?
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'Show that AF = 2·ED/(1+ED) or ED = AF/(2-AF). (Add your answer as an image)'
+csq_soln = 'proof'
+csq_check_function = lambda sub, sol: 'proof' in sub.lower() or 'show' in sub.lower() or 'derive' in sub.lower() or len(sub) > 10
+csq_size = 80
+csq_explanation = 'Using coordinate geometry: Place the unit square with A at origin. If AF = a and ED = e, the reflection conditions require that distances are preserved. Through similar triangles and the reflection property, we can derive: a = 2e/(1+e), which rearranges to e = a/(2-a).'
+</question>
+
+<question smallbox>
+csq_prompt = 'Show that AF/FB = 2·DE/EA. (Add your answer as an image)'
+csq_soln = 'proof'
+csq_check_function = lambda sub, sol: 'proof' in sub.lower() or 'ratio' in sub.lower() or 'show' in sub.lower() or len(sub) > 10
+csq_size = 80
+csq_explanation = 'If AF = a in a unit square, then FB = 1-a. Similarly, if ED = e, then EA = 1-e. From the relation e = a/(2-a), we can show that a/(1-a) = 2e/(1-e), which means AF/FB = 2·DE/EA.'
+</question>
+
+<question smallbox>
+csq_prompt = 'In a unit square ABCD, construct CG = 1 unit. Let EF be perpendicular to CG such that E lies on AD and F lies on AB. Show that AF = 2·ED/(1+ED) or ED = AF/(2-AF) or AF/FB = 2·DE/EA.'
+csq_soln = 'proof'
+csq_check_function = lambda sub, sol: 'proof' in sub.lower() or 'perpendicular' in sub.lower() or 'show' in sub.lower() or len(sub) > 10
+csq_size = 80
+csq_explanation = 'The perpendicularity condition creates similar triangles. Using coordinate geometry with the unit square, the perpendicular from a point on CG to the sides creates a predictable relationship between the intercepts on AB and AD, yielding the same formula.'
+</question>
+
+<center>
+<img src="CURRENT/fig_7.png" alt="Figure 7: Unit square with CG construction" height="250"/>
+</center>
+
+<question smallbox>
+csq_prompt = 'A quarter circle is drawn inside a square as shown in Figure 8. Show that any tangent EF to the quarter circle will divide the sides AB and AD in such a way that AF = 2·ED/(1+ED) or ED = AF/(2-AF) or AF/FB = 2·DE/EA. (Add image of your answer)'
+csq_soln = 'proof'
+csq_check_function = lambda sub, sol: 'tangent' in sub.lower() or 'circle' in sub.lower() or 'proof' in sub.lower() or len(sub) > 10
+csq_size = 80
+csq_explanation = 'For a quarter circle with center C and radius 1, any tangent line touching the circle creates a specific geometric relationship. The tangent property (perpendicular to radius at point of tangency) combined with the constraint that the tangent meets both sides creates the same algebraic relationship between the intercepts.'
+</question>
+
+<center>
+<img src="CURRENT/fig_8.png" alt="Figure 8: Quarter circle with tangent EF" height="250"/>
+</center>

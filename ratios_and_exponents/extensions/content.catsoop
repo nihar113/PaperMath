@@ -1,0 +1,47 @@
+# Extensions (Optional Challenges)
+
+These extension activities are for students who want to explore deeper mathematical connections and challenge themselves further.
+
+---
+
+## Extension Questions
+
+<question smallbox>
+csq_prompt = 'Prove algebraically that folding always preserves the √2 ratio.'
+csq_soln = 'proof'
+csq_check_function = lambda sub, sol: 'l/b' in sub.lower() or 'ratio' in sub.lower() or 'sqrt' in sub.lower() or '√2' in sub or 'b/(l/2)' in sub.lower() or '2b/l' in sub.lower()
+csq_size = 80
+csq_explanation = 'Let the original rectangle have length L and breadth B with L/B = √2. After folding in half along the length, the new dimensions are: length = B, breadth = L/2. The new ratio is B/(L/2) = 2B/L = 2/(L/B) = 2/√2 = √2. The ratio is preserved!'
+</question>
+
+<question smallbox>
+csq_prompt = 'Explore how perimeter changes when area stays constant (garland example).'
+csq_soln = 'increases'
+csq_check_function = lambda sub, sol: 'increase' in sub.lower() or 'larger' in sub.lower() or 'more' in sub.lower() or 'longer' in sub.lower() or 'thinner' in sub.lower() or 'independent' in sub.lower()
+csq_size = 80
+csq_explanation = 'When area stays constant, perimeter can increase dramatically by making the shape thinner and longer. In the garland example, cutting thinner strips creates more edges, increasing the total perimeter. Theoretically, perimeter can approach infinity while area remains fixed — this is related to fractal concepts!'
+</question>
+
+<question smallbox>
+csq_prompt = 'Explore the Silver Ratio (1 + √2) and see where it appears in paper folding.'
+csq_soln = 'silver ratio'
+csq_check_function = lambda sub, sol: 'silver' in sub.lower() or '2.414' in sub or 'diagonal' in sub.lower() or 'octagon' in sub.lower() or 'fold' in sub.lower()
+csq_size = 80
+csq_explanation = 'The Silver Ratio (1 + √2 ≈ 2.414) appears when you fold a square diagonally. It is related to the regular octagon and appears in various paper folding constructions. Just as the Golden Ratio has special geometric properties, the Silver Ratio creates self-similar patterns in paper folding and is closely connected to √2.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Compare A-series with other systems (Letter, Legal).'
+csq_soln = 'different ratios'
+csq_check_function = lambda sub, sol: 'ratio' in sub.lower() or 'letter' in sub.lower() or 'legal' in sub.lower() or 'different' in sub.lower() or 'us' in sub.lower() or 'america' in sub.lower() or 'standard' in sub.lower()
+csq_size = 80
+csq_explanation = 'US Letter (8.5" × 11") has ratio ≈ 1.29, and Legal (8.5" × 14") has ratio ≈ 1.65. Neither preserves ratio when halved! When you fold US Letter in half, you get a different aspect ratio, causing scaling problems. The A-series (ratio √2 ≈ 1.414) is mathematically superior for scaling and is the international standard (ISO 216).'
+</question>
+
+<question smallbox>
+csq_prompt = 'Investigate connections to fractal scaling or the golden ratio.'
+csq_soln = 'self-similar'
+csq_check_function = lambda sub, sol: 'self-similar' in sub.lower() or 'fractal' in sub.lower() or 'golden' in sub.lower() or 'scale' in sub.lower() or 'recursive' in sub.lower() or 'infinite' in sub.lower()
+csq_size = 80
+csq_explanation = 'A-series paper exhibits self-similarity — a key property of fractals. Each size is a scaled copy of every other size. The Golden Ratio (φ ≈ 1.618) similarly creates self-similar rectangles, but √2 is unique in preserving ratio under halving. Both ratios appear in nature, architecture, and art due to their elegant scaling properties.'
+</question>

@@ -1,0 +1,49 @@
+# Activity 3: The Special Ratio of A-Series Paper
+
+A-series is the rectangles created by the halving process we explored in Activity 2.
+
+The specialty of A-series paper is that the **ratio of length to breadth is the same for all these papers**. How will you prove this? We saw this through data in Activity 2. Now let's prove it mathematically.
+
+---
+
+## Proof 1: Aspect Ratio (Visual Proof)
+
+Place A4, A5, A6… on top of one another, all touching at one corner. Their diagonals align, proving the same ratio.
+
+<center>
+<img src="CURRENT/activity3_1.png" alt="Figure 1: Diagonal Alignment Proof" height="300"/>
+</center>
+
+---
+
+## Proof 2: Similarity of Triangles
+
+Show that the triangles formed on the A4 and A5 sheets are similar, so the ratio is constant.
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'What is the ratio L/B for an A-series paper given the above observation? Figure out algebraically.'
+csq_soln = '√2'
+csq_check_function = lambda sub, sol: 'sqrt(2)' in sub.lower() or '√2' in sub or 'root 2' in sub.lower() or '1.414' in sub or '2^(1/2)' in sub or '2^0.5' in sub
+csq_size = 50
+csq_explanation = 'Let the rectangle have length L and breadth B. When folded in half, the new rectangle has length B and breadth L/2. For the ratio to stay constant: L/B = B/(L/2) = 2B/L. This gives L²/B² = 2, so L/B = √2.'
+</question>
+
+<question smallbox>
+csq_prompt = 'For which rectangle does the ratio remain constant under halving?'
+csq_soln = '√2 ratio'
+csq_check_function = lambda sub, sol: 'sqrt(2)' in sub.lower() or '√2' in sub or 'root 2' in sub.lower() or '1.414' in sub or 'a-series' in sub.lower() or 'a4' in sub.lower()
+csq_size = 50
+csq_explanation = 'Only rectangles with the √2 ratio (L/B = √2 ≈ 1.414) maintain their aspect ratio when halved. This is the defining property of A-series paper.'
+</question>
+
+<question smallbox>
+csq_prompt = 'What does √2 being irrational mean for exact measurement?'
+csq_soln = 'cannot measure exactly'
+csq_check_function = lambda sub, sol: 'exact' in sub.lower() or 'irrational' in sub.lower() or 'infinite' in sub.lower() or 'decimal' in sub.lower() or 'approximate' in sub.lower() or 'never' in sub.lower() or 'cannot' in sub.lower() or "can't" in sub.lower()
+csq_size = 80
+csq_explanation = 'Since √2 is irrational, it has an infinite, non-repeating decimal expansion (1.41421356...). This means we can never measure the exact dimensions of A-series paper — we can only approximate them. In practice, A4 dimensions (297mm × 210mm) are rounded values!'
+</question>

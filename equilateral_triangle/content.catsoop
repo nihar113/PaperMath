@@ -1,0 +1,67 @@
+# Making an Equilateral Triangle from an A4 Sheet
+
+---
+
+An **equilateral triangle** is a triangle in which all three sides are equal and all three angles measure 60 degrees. Usually, we draw one with a scale or compass. This learning module introduces students to the mathematics of paper folding where we discover how to fold an A4 sheet to create an exact equilateral triangle — without using any instruments.
+
+**Before you read further, take a sheet of A4 paper and try it yourself. Can you fold it to make an equilateral triangle?**
+
+---
+
+## Grade Levels
+
+**Middle School (Grades 6–8):**
+- Geometry basics: Triangles (types based on sides, angles)
+- Symmetry: Reflection across a line
+- Practical Geometry: Paper folding as construction
+
+**Secondary School (Grades 9–10):**
+- Triangles: Congruence criteria (SSS, SAS, RHS)
+- Properties of perpendicular bisectors
+- Proofs: Transitivity of equality
+- Constructions: Exact figures without compass/scale
+
+---
+
+## Learning Objectives
+
+By the end of this activity, students will be able to:
+
+- Construct an equilateral triangle from an A4 rectangle using only folds
+- Explain why the folds work using perpendicular bisectors and congruence
+- Derive the angles made by certain creases in the folding method
+
+---
+
+## Skills Enhanced
+
+- Spatial reasoning
+- Geometric proof (congruence, locus, angle bisection)
+- Measurement checking and verification
+
+---
+
+## Key Words and Concepts
+
+Perpendicular bisector; reflection across a fold; congruence; transitivity; isosceles triangle; equilateral triangle; rotation; angle measures
+
+---
+
+## Materials Needed
+
+- A square sheet of paper (A4 folded into a square works)
+- Pencil
+- Ruler (for checking only)
+- Notebook or space on this sheet for answers
+
+---
+
+## Activities
+
+Work through these activities in order to master the art of folding equilateral triangles:
+
+1. [First Attempt](CURRENT/first_attempt) — Your first try at folding an equilateral triangle
+2. [One Equilateral Triangle](CURRENT/one_equilateral_triangle) — A reliable method to fold one equilateral triangle
+3. [Largest Equilateral Triangle](CURRENT/largest_equilateral_triangle) — How to fold the largest possible equilateral triangle from a rectangle
+4. [Equilateral Triangle to Largest Equilateral Triangle](CURRENT/triangle_to_largest) — Transform any equilateral triangle into the largest one
+5. [Equilateral Triangle in a Square](CURRENT/triangle_in_square) — Inscribe an equilateral triangle in a square

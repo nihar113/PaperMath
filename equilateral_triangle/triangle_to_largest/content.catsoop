@@ -1,0 +1,52 @@
+# Activity 4: Equilateral Triangle to Largest Equilateral Triangle
+
+The largest equilateral triangle in Activity 3 is related to the triangle formed in Activity 2. The smaller triangle from Activity 2 is rotated and enlarged evenly to get the largest equilateral triangle.
+
+<center>
+<img src="CURRENT/fig8.png" alt="Figure 8" height="200"/>
+</center>
+
+This is done by fixing the bottom left corner of the triangle with the corner of the paper and then rotating the triangle about this point.
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'What is the angle at which the triangle moves about the fixed point?'
+csq_soln = '30'
+csq_check_function = lambda sub, sol: '30' in sub
+csq_size = 30
+csq_explanation = 'The triangle rotates by 30° about the fixed corner. This is because the original triangle has a 60° angle at the corner, and the largest triangle has a vertex along the bottom edge, requiring a 30° rotation (half of 60°).'
+</question>
+
+<question smallbox>
+csq_prompt = 'If the length of sides of triangle in Figure 8(a) is 1 unit, what is the length of sides of triangle in Figure 8(b)?'
+csq_soln = '2'
+csq_check_function = lambda sub, sol: '2' in sub
+csq_size = 20
+csq_explanation = 'The side length doubles from 1 unit to 2 units. The largest equilateral triangle has sides that are twice the length of the smaller triangle formed in Activity 2.'
+</question>
+
+<question multiplechoice>
+csq_prompt = 'Figure 8(b) shows that the distances marked as "a" are the same. Is this correct?'
+csq_options = [
+    'Yes, the distances are equal',
+    'No, the distances are different',
+    'Cannot determine from the figure'
+]
+csq_soln = 'Yes, the distances are equal'
+csq_explanation = 'Yes, the distances marked as "a" are equal. This is a key property that emerges from the rotation and scaling of the equilateral triangle.'
+</question>
+
+<question smallbox>
+csq_prompt = 'The distance of the vertex sliding along the top edge from the top left vertex is always the same as the length of the side of the triangle below the middle line. Prove this.'
+csq_soln = 'equal'
+csq_check_function = lambda sub, sol: 'equal' in sub.lower() or 'same' in sub.lower() or 'congruent' in sub.lower()
+csq_size = 80
+csq_explanation = 'As the triangle rotates about the fixed corner, the vertex traces a path along the top edge. Due to the properties of equilateral triangles and the 60° angles involved, the distance from the top left vertex to the sliding point equals the portion of the triangle side that lies below the middle fold line. This can be proven using congruent triangles formed by the fold lines and the triangle sides.'
+</question>
+
+<center>
+<img src="CURRENT/fig9.png" alt="Figure 9" height="200"/>
+</center>

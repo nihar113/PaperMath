@@ -1,0 +1,60 @@
+# Activity 4: Reasoning and Proof (High Ceiling)
+
+This is a deeper mathematical investigation. You will examine the triangles formed during folding and use ideas from geometry—such as similarity and Pythagoras' theorem—to explain why the folding methods produce exact fractions. Advanced learners can extend this to algebraic generalizations, algorithms, and even irrational numbers. This activity highlights how concrete folding leads naturally to abstract proof.
+
+---
+
+## Steps
+
+**Step 1:** Look carefully at the triangles formed in the 1/3 fold.
+
+**Step 2:** Think about how their angles and sides compare.
+
+**Step 3:** Use triangle similarity or Pythagoras' theorem to explain why the fold works.
+
+---
+
+## Questions
+
+<question smallbox>
+csq_prompt = 'Can you prove why folding to the midpoint always gives 1/3? (Add your answer as an image)'
+csq_soln = 'proof'
+csq_check_function = lambda sub, sol: 'triangle' in sub.lower() or 'similar' in sub.lower() or 'ratio' in sub.lower() or 'proof' in sub.lower() or len(sub) > 10
+csq_size = 80
+csq_explanation = 'Using similar triangles: When you fold the bottom-left corner to the midpoint of the top edge, you create similar triangles. If the square has side 1, and the fold creates a point at distance x from the bottom-right corner, then by similarity: x/1 = (1-x)/(1/2), which gives x = 2/3. Thus the remaining portion is 1/3.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Can you show, whenever we start with a unit fraction 1/n, how we get 1/(n+1)? (Add your answer as an image)'
+csq_soln = 'formula'
+csq_check_function = lambda sub, sol: 'n+1' in sub.lower() or 'n + 1' in sub.lower() or 'recursive' in sub.lower() or 'formula' in sub.lower() or len(sub) > 10
+csq_size = 80
+csq_explanation = 'This is Haga\'s theorem generalization: If you mark a point at 1/n from one corner and fold another corner to it, the fold creates a point at 1/(n+1). Algebraically, if AF = 1/n, then the fold produces ED = 1/(n+1). This recursive property allows construction of any unit fraction!'
+</question>
+
+<question smallbox>
+csq_prompt = 'How could you use this formula to create any fraction?'
+csq_soln = 'descriptive'
+csq_check_function = lambda sub, sol: len(sub) > 10
+csq_size = 80
+csq_explanation = 'To create any fraction p/q: First construct 1/q using repeated applications of Haga\'s theorem (1/2 → 1/3 → 1/4 → ... → 1/q). Then mark p copies of 1/q to get p/q. Alternatively, use combinations of folds to reach the desired fraction directly.'
+</question>
+
+<question multiplechoice>
+csq_prompt = 'Can you create irrational numbers using this method?'
+csq_options = [
+    'Yes',
+    'No',
+    'Only some irrational numbers'
+]
+csq_soln = 'No'
+csq_explanation = 'No, this folding method can only create rational numbers (fractions). Irrational numbers like √2 or π cannot be exactly constructed through a finite number of Haga-type folds, as each fold produces a rational fraction. However, you can approximate irrational numbers by creating fractions that get closer and closer.'
+</question>
+
+<question smallbox>
+csq_prompt = 'Express folding as an algorithm (computational thinking).'
+csq_soln = 'descriptive'
+csq_check_function = lambda sub, sol: len(sub) > 10
+csq_size = 80
+csq_explanation = 'Algorithm for 1/n: (1) Start with a unit square, (2) Mark point P at 1/2 on top edge, (3) Fold bottom-left corner to P, creating point Q at 1/3 on left edge, (4) To get 1/4: mark point at 1/3, fold corner to it, (5) Repeat: to get 1/(k+1), fold to the point at 1/k, (6) Continue until reaching 1/n.'
+</question>
